@@ -1,0 +1,11 @@
+# segredos e dados reais: nunca no git
+painel-smart/api/config.php
+**/.env
+**/dados.json
+**/dados.anterior.json
+dados-painel-*.json
+node_modules/
+
+# fotos de entrega: nunca no git (so o .htaccess)
+painel-smart/api/fotos/*
+!painel-smart/api/fotos/.htaccess

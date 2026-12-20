@@ -1,0 +1,2 @@
+# Apache serve .mjs como text/plain e o navegador recusa o modulo ES de precificacao.mjs
+AddType text/javascript .mjs

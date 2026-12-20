@@ -1,0 +1,4 @@
+# Ninguém acessa a configuração nem o SQL pelo navegador.
+<FilesMatch "^(config(\.sample)?\.php|schema\.sql|db\.php|sessao\.php)$">
+  Require all denied
+</FilesMatch>
